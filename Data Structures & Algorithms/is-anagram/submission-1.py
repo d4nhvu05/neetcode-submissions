@@ -1,0 +1,13 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        countS={}
+        countT={}
+        for x in s:
+            countS[x]= countS.get(x,0)+1
+        for x in t:
+            countT[x]= countT.get(x,0) +1
+        return countT==countS
+
+
+     
+        
